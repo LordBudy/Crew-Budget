@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- для cacheDir (у тебя zip и pdf лежат в cache/reports) -->
+    <cache-path name="cache" path="." />
+
+    <!-- на всякий случай, если будешь писать в filesDir -->
+    <files-path name="files" path="." />
+
+    <!-- если вдруг понадобится externalCacheDir -->
+    <external-cache-path name="external_cache" path="." />
+</paths>

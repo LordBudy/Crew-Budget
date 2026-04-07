@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft shadow for depth -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.22"
+        android:pathData="M18,44 L36,34 L54,44 L36,54 Z
+                          M36,58 L54,48 L72,58 L54,68 Z
+                          M22,70 L78,70 L78,74 L22,74 Z" />
+
+    <!-- Boxes (cardboard colors) -->
+    <!-- Box 1 top -->
+    <path android:fillColor="#F59E0B" android:pathData="M18,42 L36,32 L54,42 L36,52 Z"/>
+    <path android:fillColor="#D97706" android:pathData="M18,42 V60 L36,70 V52 Z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M54,42 V60 L36,70 V52 Z"/>
+
+    <!-- Tape line -->
+    <path android:fillColor="#FFF7ED" android:fillAlpha="0.75"
+        android:pathData="M34,40 L38,38 L38,56 L34,58 Z"/>
+
+    <!-- Box 2 front -->
+    <path android:fillColor="#F59E0B" android:pathData="M36,56 L54,46 L72,56 L54,66 Z"/>
+    <path android:fillColor="#D97706" android:pathData="M36,56 V74 L54,84 V66 Z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M72,56 V74 L54,84 V66 Z"/>
+
+    <!-- Base line -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85" android:pathData="M20,86 H88 V90 H20 Z"/>
+
+    <!-- Chart line (bright white with green glow dot) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,78 L34,66 L46,72 L58,58 L70,64 L84,48"/>
+
+    <!-- Up arrow head -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M84,40 L96,52 L84,64 Z"/>
+
+    <!-- Endpoint glow -->
+    <path
+        android:fillColor="#22C55E"
+        android:fillAlpha="0.35"
+        android:pathData="M84,48 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/>
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M84,48 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+
+    <!-- Paper money (banknote) top-right -->
+    <!-- Outer note -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M62,14 H94 C96.2,14 98,15.8 98,18 V38 C98,40.2 96.2,42 94,42 H62 C59.8,42 58,40.2 58,38 V18 C58,15.8 59.8,14 62,14 Z"/>
+
+    <!-- Inner note -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M64,18 H92 C93.1,18 94,18.9 94,20 V36 C94,37.1 93.1,38 92,38 H64 C62.9,38 62,37.1 62,36 V20 C62,18.9 62.9,18 64,18 Z"/>
+
+    <!-- Note center circle -->
+    <path
+        android:fillColor="#0F172A"
+        android:fillAlpha="0.30"
+        android:pathData="M78,28 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+
+    <!-- Currency sign -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,21.5 C76.2,21.5 75,22.6 75,24.0 c0,1.3 1.0,2.0 2.6,2.4 1.3,0.3 1.8,0.6 1.8,1.1 0,0.6-0.6,1.0-1.6,1.0 -1.0,0-1.9-0.3-2.6-0.8 l-0.9,1.7 c0.7,0.5 1.7,0.8 2.9,0.9 V34 h1.7 v-1.3 c1.9-0.3 2.9-1.5 2.9-2.8 0-1.6-1.1-2.4-3.2-2.9 -1.2-0.3-1.6-0.5-1.6-1.0 0-0.5 0.4-0.9 1.4-0.9 0.8,0 1.6,0.2 2.2,0.6 l0.8-1.6 c-0.6-0.3-1.4-0.6-2.2-0.6 V20.5 h-1.7 v1.0 z"/>
+
+    <!-- Corner marks -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"
+        android:pathData="M64,20 H68 V22 H66 V24 H64 Z
+                          M92,20 H88 V22 H90 V24 H92 Z
+                          M64,36 H68 V34 H66 V32 H64 Z
+                          M92,36 H88 V34 H90 V32 H92 Z"/>
+
+    <!-- Small sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M20,22 L22,26 L26,28 L22,30 L20,34 L18,30 L14,28 L18,26 Z"/>
+</vector>
