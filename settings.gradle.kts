@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Inventory Control"
+rootProject.name = "Crew Budget"
 include(":app")

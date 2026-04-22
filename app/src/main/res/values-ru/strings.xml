@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Учет товаров</string>
+    <string name="app_name">Бюджет команды</string>
 
     <!-- FavoriteItemMenu -->
     <string name="menu_title">Меню</string>

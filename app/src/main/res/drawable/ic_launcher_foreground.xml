@@ -65,7 +65,7 @@
         android:fillColor="#22C55E"
         android:pathData="M64,18 H92 C93.1,18 94,18.9 94,20 V36 C94,37.1 93.1,38 92,38 H64 C62.9,38 62,37.1 62,36 V20 C62,18.9 62.9,18 64,18 Z"/>
 
-    <!-- Note center circle -->
+    <!-- NotesEvent center circle -->
     <path
         android:fillColor="#0F172A"
         android:fillAlpha="0.30"

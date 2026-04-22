@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Inventory Control</string>
+    <string name="app_name" translatable="false">Crew Budget</string>
 
     <!-- FavoriteItemMenu -->
     <string name="menu_title">Menu</string>

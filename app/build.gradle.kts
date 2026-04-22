@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.ucepro.inventorycontrol"
+    namespace = "com.ucepro.crewbudget"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.ucepro.inventorycontrol"
+        applicationId = "com.ucepro.crewbudget"
         minSdk = 29
         targetSdk = 35
         versionCode = 1
